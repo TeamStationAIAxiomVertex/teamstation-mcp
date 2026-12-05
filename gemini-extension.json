@@ -1,0 +1,10 @@
+{
+  "name": "teamstation-mcp",
+  "version": "1.1.0",
+  "description": "Nearshore engineering answers for CTOs and CIOs from TeamStation AI: teams in Latin America, capacity plans, pricing and AWS Marketplace. Read only, no sign-in.",
+  "mcpServers": {
+    "teamstation": {
+      "httpUrl": "https://mcp.teamstation.dev/mcp"
+    }
+  }
+}
