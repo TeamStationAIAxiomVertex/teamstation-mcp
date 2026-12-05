@@ -61,3 +61,7 @@ Cursor and other clients:
 - A purchase through AWS Marketplace may count toward a PPA or EDP commitment, as the buyer's AWS account team confirms.
 - Axiom Cortex is an evidence layer. It is not an automated hiring decision.
 - Vendor comparisons are authored by TeamStation AI.
+
+## License
+
+The files in this project are under the MIT license. The license covers these files, not the hosted service or its content.
